@@ -1,0 +1,959 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "apt:cmake",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "cmake",
+      "type": "application"
+    },
+    {
+      "bom-ref": "apt:git",
+      "description": "Package named by the Docker apt recipe.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "Dockerfile"
+          }
+        ]
+      },
+      "name": "git",
+      "type": "application"
+    },
+    {
+      "bom-ref": "apt:libffi-dev",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "libffi-dev",
+      "type": "library"
+    },
+    {
+      "bom-ref": "apt:libssl-dev",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "libssl-dev",
+      "type": "library"
+    },
+    {
+      "bom-ref": "apt:python",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python",
+      "type": "platform"
+    },
+    {
+      "bom-ref": "apt:python-dev",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-dev",
+      "type": "library"
+    },
+    {
+      "bom-ref": "apt:python-netaddr",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-netaddr",
+      "type": "library"
+    },
+    {
+      "bom-ref": "apt:python-pip",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-pip",
+      "type": "application"
+    },
+    {
+      "bom-ref": "apt:python-qt4",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-qt4",
+      "type": "library"
+    },
+    {
+      "bom-ref": "apt:qt4-qmake",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "qt4-qmake",
+      "type": "application"
+    },
+    {
+      "bom-ref": "apt:tesseract-ocr",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "tesseract-ocr",
+      "type": "application"
+    },
+    {
+      "bom-ref": "apt:wget",
+      "description": "Package named by the Docker apt recipe.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "Dockerfile"
+          }
+        ]
+      },
+      "name": "wget",
+      "type": "application"
+    },
+    {
+      "bom-ref": "apt:xvfb",
+      "description": "Package named by the legacy apt recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "xvfb",
+      "type": "application"
+    },
+    {
+      "bom-ref": "browser:firefox",
+      "description": "Browser invoked through Selenium. No version is declared.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "modules/selenium_module.py"
+          }
+        ]
+      },
+      "name": "Firefox",
+      "type": "application"
+    },
+    {
+      "bom-ref": "browser:geckodriver",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/mozilla/geckodriver/releases/download/v0.13.0/geckodriver-v0.13.0-linux32.tar.gz"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/mozilla/geckodriver/releases/download/v0.13.0/geckodriver-v0.13.0-linux64.tar.gz"
+        }
+      ],
+      "name": "geckodriver",
+      "type": "application",
+      "version": "0.13.0"
+    },
+    {
+      "bom-ref": "browser:phantomjs-2.1.1",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-2.1.1-linux-i686.tar.bz2"
+        },
+        {
+          "type": "distribution",
+          "url": "https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-2.1.1-linux-x86_64.tar.bz2"
+        }
+      ],
+      "name": "PhantomJS",
+      "type": "application",
+      "version": "2.1.1"
+    },
+    {
+      "bom-ref": "browser:phantomjs-kali",
+      "description": "Separate Kali downloads have no declared version.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.christophertruncer.com/InstallMe/kali2phantomjs"
+        },
+        {
+          "type": "distribution",
+          "url": "https://www.christophertruncer.com/InstallMe/phantom32kali2"
+        },
+        {
+          "type": "distribution",
+          "url": "https://www.christophertruncer.com/InstallMe/phantomjs"
+        },
+        {
+          "type": "distribution",
+          "url": "https://www.christophertruncer.com/InstallMe/kali32phantomjs"
+        }
+      ],
+      "name": "PhantomJS",
+      "type": "application"
+    },
+    {
+      "bom-ref": "docker:phusion-baseimage",
+      "description": "Docker base image declared without a tag or digest.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "Dockerfile"
+          }
+        ]
+      },
+      "name": "phusion/baseimage",
+      "purl": "pkg:docker/phusion/baseimage",
+      "type": "container"
+    },
+    {
+      "bom-ref": "extension:dismissauth",
+      "description": "Version comes from the vendored Firefox extension manifest.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/dismissauth.xpi"
+          }
+        ]
+      },
+      "name": "DismissAuth",
+      "type": "library",
+      "version": "1.0"
+    },
+    {
+      "bom-ref": "file:bin/bootstrap.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b6a9ec1aeab546185236a799afc196f8f5d50e988d0f036e8e8e2236c74fe74a"
+        }
+      ],
+      "name": "bin/bootstrap.css",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/bootstrap.min.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aebf611c1438dc7ec748e9a6364c734066b34bf2a1c7e2fc6511ed784635b50e"
+        }
+      ],
+      "name": "bin/bootstrap.min.css",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/bootstrap.min.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97dc6344dadaedfc8d671b84c0b81549cf835e804dd02b8fbd0e6e7e0cc961d6"
+        }
+      ],
+      "name": "bin/bootstrap.min.js",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/dataTables.bootstrap4.min.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2e9ca44dd8cc9be8d52e90d68983a41fc6d88a2b616f881a8cc627227823d76f"
+        }
+      ],
+      "name": "bin/dataTables.bootstrap4.min.css",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/dataTables.bootstrap4.min.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3da84326475ad659af89682a7dfcb809cac408814f2425a86bd100a95c7b4dff"
+        }
+      ],
+      "name": "bin/dataTables.bootstrap4.min.js",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/dismissauth.xpi",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b9d34cb06a22db941def9bd18340cce44adc6947df0863f691c18d0f4931a19"
+        }
+      ],
+      "name": "bin/dismissauth.xpi",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/jquery-1.11.3.min.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ecb916133a9376911f10bc5c659952eb0031e457f5df367cde560edbfba38fb8"
+        }
+      ],
+      "name": "bin/jquery-1.11.3.min.js",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/jquery-3.2.1.min.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "87083882cc6015984eb0411a99d3981817f5dc5c90ba24f0940420c5548d82de"
+        }
+      ],
+      "name": "bin/jquery-3.2.1.min.js",
+      "type": "file"
+    },
+    {
+      "bom-ref": "file:bin/jquery.dataTables.min.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a9c575c2bf9b9f836806dc58aa0866cb558806fc5ea1ef2f4250a8c0b1be7278"
+        }
+      ],
+      "name": "bin/jquery.dataTables.min.js",
+      "type": "file"
+    },
+    {
+      "bom-ref": "git:docker-upstream-eyewitness",
+      "description": "The Docker recipe clones this separate checkout without pinning a revision.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "Dockerfile"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ChrisTruncer/EyeWitness.git"
+        }
+      ],
+      "name": "EyeWitness upstream source",
+      "type": "application"
+    },
+    {
+      "bom-ref": "git:rdpy",
+      "description": "The installer clones a fork without pinning a revision.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          },
+          {
+            "location": "modules/rdp_module.py"
+          },
+          {
+            "location": "modules/vnc_module.py"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ChrisTruncer/rdpy.git"
+        }
+      ],
+      "name": "RDPY",
+      "type": "library"
+    },
+    {
+      "bom-ref": "import:netaddr",
+      "description": "Observed Python import without a confirmed installed version.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "modules/helpers.py"
+          }
+        ]
+      },
+      "name": "netaddr",
+      "purl": "pkg:pypi/netaddr",
+      "type": "library"
+    },
+    {
+      "bom-ref": "import:pil",
+      "description": "Observed Python import. The distribution providing PIL is unconfirmed.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "modules/rdp_module.py"
+          }
+        ]
+      },
+      "name": "PIL",
+      "type": "library"
+    },
+    {
+      "bom-ref": "import:qt4reactor",
+      "description": "Observed Python import without a confirmed installed version.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "modules/rdp_module.py"
+          }
+        ]
+      },
+      "name": "qt4reactor",
+      "purl": "pkg:pypi/qt4reactor",
+      "type": "library"
+    },
+    {
+      "bom-ref": "import:twisted",
+      "description": "Observed Python import without a confirmed installed version.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "modules/rdp_module.py"
+          }
+        ]
+      },
+      "name": "Twisted",
+      "purl": "pkg:pypi/twisted",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:asn1crypto",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "asn1crypto",
+      "purl": "pkg:pypi/asn1crypto",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:beautifulsoup4",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "beautifulsoup4",
+      "purl": "pkg:pypi/beautifulsoup4",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:enum34",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "enum34",
+      "purl": "pkg:pypi/enum34",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:fuzzywuzzy",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "fuzzywuzzy",
+      "purl": "pkg:pypi/fuzzywuzzy",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:ipaddress",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "ipaddress",
+      "purl": "pkg:pypi/ipaddress",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:pyasn1",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "pyasn1",
+      "purl": "pkg:pypi/pyasn1",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:pytesseract",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "pytesseract",
+      "purl": "pkg:pypi/pytesseract",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:python-levenshtein",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-levenshtein",
+      "purl": "pkg:pypi/python-levenshtein",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:python-qt-binding",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-qt-binding",
+      "purl": "pkg:pypi/python-qt-binding",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:pyvirtualdisplay",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "pyvirtualdisplay",
+      "purl": "pkg:pypi/pyvirtualdisplay",
+      "type": "library"
+    },
+    {
+      "bom-ref": "pypi:selenium",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "selenium",
+      "purl": "pkg:pypi/selenium@3.5.0",
+      "type": "library",
+      "version": "3.5.0"
+    },
+    {
+      "bom-ref": "rpm:epel-release",
+      "description": "Optional EPEL repository package in the CentOS installer.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "http://linux.mirrors.es.net/fedora-epel/6/i386/epel-release-6-8.noarch.rpm"
+        }
+      ],
+      "name": "epel-release",
+      "type": "file",
+      "version": "6-8"
+    },
+    {
+      "bom-ref": "runtime:python-2.7",
+      "description": "Version series requested by the legacy Travis configuration.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": ".travis.yml"
+          }
+        ]
+      },
+      "name": "Python",
+      "type": "platform",
+      "version": "2.7"
+    },
+    {
+      "bom-ref": "web:bootstrap-3.3.7",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "modules/reporting.py"
+          }
+        ]
+      },
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+        }
+      ],
+      "name": "bootstrap",
+      "purl": "pkg:npm/bootstrap@3.3.7",
+      "type": "library",
+      "version": "3.3.7"
+    },
+    {
+      "bom-ref": "web:bootstrap-4.0.0-alpha.6",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/bootstrap.min.css"
+          },
+          {
+            "location": "bin/bootstrap.min.js"
+          }
+        ]
+      },
+      "name": "bootstrap",
+      "purl": "pkg:npm/bootstrap@4.0.0-alpha.6",
+      "type": "library",
+      "version": "4.0.0-alpha.6"
+    },
+    {
+      "bom-ref": "web:bootstrap-4.0.0-beta",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/bootstrap.css"
+          }
+        ]
+      },
+      "name": "bootstrap",
+      "purl": "pkg:npm/bootstrap@4.0.0-beta",
+      "type": "library",
+      "version": "4.0.0-beta"
+    },
+    {
+      "bom-ref": "web:datatables-bootstrap-integration",
+      "description": "The JavaScript banner names Bootstrap 3 integration but the filenames refer to Bootstrap 4. No integration version is recorded.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/dataTables.bootstrap4.min.css"
+          },
+          {
+            "location": "bin/dataTables.bootstrap4.min.js"
+          }
+        ]
+      },
+      "name": "DataTables Bootstrap integration",
+      "type": "library"
+    },
+    {
+      "bom-ref": "web:datatables.net-1.10.16",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/jquery.dataTables.min.js"
+          }
+        ]
+      },
+      "name": "datatables.net",
+      "purl": "pkg:npm/datatables.net@1.10.16",
+      "type": "library",
+      "version": "1.10.16"
+    },
+    {
+      "bom-ref": "web:jquery-1.11.3",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/jquery-1.11.3.min.js"
+          }
+        ]
+      },
+      "name": "jquery",
+      "purl": "pkg:npm/jquery@1.11.3",
+      "type": "library",
+      "version": "1.11.3"
+    },
+    {
+      "bom-ref": "web:jquery-3.2.1",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/jquery-3.2.1.min.js"
+          }
+        ]
+      },
+      "name": "jquery",
+      "purl": "pkg:npm/jquery@3.2.1",
+      "type": "library",
+      "version": "3.2.1"
+    },
+    {
+      "bom-ref": "web:normalize.css-5.0.0",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/bootstrap.min.css"
+          }
+        ]
+      },
+      "name": "normalize.css",
+      "purl": "pkg:npm/normalize.css@5.0.0",
+      "type": "library",
+      "version": "5.0.0"
+    },
+    {
+      "bom-ref": "web:tether",
+      "description": "The vendored Bootstrap JavaScript references Tether for tooltips.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "bin/bootstrap.min.js"
+          }
+        ]
+      },
+      "name": "Tether",
+      "purl": "pkg:npm/tether",
+      "type": "library"
+    },
+    {
+      "bom-ref": "yum:PyQt4",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "PyQt4",
+      "type": "library"
+    },
+    {
+      "bom-ref": "yum:PyQt4-webkit",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "PyQt4-webkit",
+      "type": "library"
+    },
+    {
+      "bom-ref": "yum:cmake",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "cmake",
+      "type": "application"
+    },
+    {
+      "bom-ref": "yum:python",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python",
+      "type": "platform"
+    },
+    {
+      "bom-ref": "yum:python-argparse",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-argparse",
+      "type": "library"
+    },
+    {
+      "bom-ref": "yum:python-dev",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-dev",
+      "type": "library"
+    },
+    {
+      "bom-ref": "yum:python-netaddr",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-netaddr",
+      "type": "library"
+    },
+    {
+      "bom-ref": "yum:python-pip",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "python-pip",
+      "type": "application"
+    },
+    {
+      "bom-ref": "yum:tesseract-ocr",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "tesseract-ocr",
+      "type": "application"
+    },
+    {
+      "bom-ref": "yum:xvfb",
+      "description": "Package named by the legacy yum recipe. Availability varies by distribution.",
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "setup/setup.sh"
+          }
+        ]
+      },
+      "name": "xvfb",
+      "type": "application"
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "EyeWitness"
+      ]
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "EyeWitness",
+      "name": "EyeWitness",
+      "type": "application"
+    },
+    "properties": [
+      {
+        "name": "eyewitness:sbom:reviewed-inputs-sha256",
+        "value": "afc6de741685555d928e338aed7336d79f691ebe9578d12a67ede3770a024a17"
+      }
+    ]
+  },
+  "specVersion": "1.6",
+  "version": 1
+}
