@@ -32,6 +32,35 @@ A complete usage guide which documents EyeWitness features and its typical use c
 ./EyeWitness -f rdp.txt --rdp
 ```
 
+### Software bill of materials
+
+[`sbom.cdx.json`](sbom.cdx.json) is the CycloneDX 1.6 inventory for this source
+checkout. It records the dependencies named by the legacy installer and
+Dockerfile, selected runtime imports, and third-party browser assets. Bundled
+files have SHA-256 hashes. Entries omit the version when the available evidence
+does not identify one.
+
+The composition is incomplete. The repository has no dependency lockfile, and
+the Dockerfile uses an unpinned base image and clones an unpinned upstream
+EyeWitness checkout. The inventory covers the declarations in this repository
+and the files it ships. Resolved transitive dependencies, installed OS or
+browser contents, and the built container require a separate inventory.
+
+When changing a tracked source, build input, or bundled file, review the dependency
+impact and update `scripts/sbom-inputs.json` with the resulting component changes
+and input hashes. Use `shasum -a 256 <path>` to calculate each reviewed hash.
+Stage new or deleted inputs so Git includes the changes in the inventory check.
+With Git and Python 3, regenerate and verify the SBOM from the checkout root.
+
+```sh
+python3 scripts/sbom.py
+python3 scripts/sbom.py --check
+```
+
+The `cyclonedx-sbom` check fails for a missing SBOM, stale output, or unreviewed
+changes to a tracked input. Regeneration and verification work without running
+the installer or downloading dependencies.
+
 ### Docker
 Now you can execute EyeWitness in a docker container and prevent you from install unnecessary dependencies in your host machine.
 
